@@ -141,6 +141,7 @@ Install data fixtures
 
     /opt/venv/bin/python manage.py loaddata dummy_user
     /opt/venv/bin/python manage.py loaddata counties
+    /opt/venv/bin/python manage.py loaddata cities
     /opt/venv/bin/python manage.py loaddata pages
     /opt/venv/bin/python manage.py loaddata category
     /opt/venv/bin/python manage.py loaddata severity
