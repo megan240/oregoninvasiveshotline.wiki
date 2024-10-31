@@ -117,18 +117,6 @@ Prepare database
 Install data fixtures
 ---------------------
 
-- The `species` fixture appears to be out-of-date. Edit the fixture::
-
-    oregoninvasiveshotline/species/fixtures/species.json
-
-  by replacing all occurences of::
-
-    "category": 5,
-
-  with::
-
-    "category": 13,
-
 - Ensure all containers are running::
 
     docker compose up -d ; docker compose ps
