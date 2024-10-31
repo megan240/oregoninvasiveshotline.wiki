@@ -1,5 +1,3 @@
-# Migrating and Loading Cities Data Post-Bootstrap
-
 ## Introduction
 
 This guide provides instructions on how to migrate and load the cities data into the Oregon Invasive Species Hotline application after it has already been bootstrapped.
