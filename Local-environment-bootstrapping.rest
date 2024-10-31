@@ -44,74 +44,74 @@ Prepare database
 
   The output should look something akin to::
 
-bootstrap-1  | Docker secret 'SentryDSN' is unavailable.
-bootstrap-1  | The backend 'emcee.backends.docker' does not support SMTP configuration.
-bootstrap-1  | Docker secret 'GOOGLE_API_KEY' is unavailable.
-bootstrap-1  | Operations to perform:
-bootstrap-1  |   Apply all migrations: admin, auth, cities, comments, contenttypes, counties, flatpages, images, notifications, reports, sessions, sites, species, users
-bootstrap-1  | Running migrations:
-bootstrap-1  |   Applying users.0001_initial... OK
-bootstrap-1  |   Applying contenttypes.0001_initial... OK
-bootstrap-1  |   Applying admin.0001_initial... OK
-bootstrap-1  |   Applying admin.0002_logentry_remove_auto_add... OK
-bootstrap-1  |   Applying admin.0003_logentry_add_action_flag_choices... OK
-bootstrap-1  |   Applying contenttypes.0002_remove_content_type_name... OK
-bootstrap-1  |   Applying auth.0001_initial... OK
-bootstrap-1  |   Applying auth.0002_alter_permission_name_max_length... OK
-bootstrap-1  |   Applying auth.0003_alter_user_email_max_length... OK
-bootstrap-1  |   Applying auth.0004_alter_user_username_opts... OK
-bootstrap-1  |   Applying auth.0005_alter_user_last_login_null... OK
-bootstrap-1  |   Applying auth.0006_require_contenttypes_0002... OK
-bootstrap-1  |   Applying auth.0007_alter_validators_add_error_messages... OK
-bootstrap-1  |   Applying auth.0008_alter_user_username_max_length... OK
-bootstrap-1  |   Applying auth.0009_alter_user_last_name_max_length... OK
-bootstrap-1  |   Applying auth.0010_alter_group_name_max_length... OK
-bootstrap-1  |   Applying auth.0011_update_proxy_permissions... OK
-bootstrap-1  |   Applying auth.0012_alter_user_first_name_max_length... OK
-bootstrap-1  |   Applying cities.0001_initial... OK
-bootstrap-1  |   Applying species.0001_initial... OK
-bootstrap-1  |   Applying reports.0001_initial... OK
-bootstrap-1  |   Applying comments.0001_initial... OK
-bootstrap-1  |   Applying comments.0002_auto_20150813_0849... OK
-bootstrap-1  |   Applying comments.0003_change_default_visibility... OK
-bootstrap-1  |   Applying counties.0001_initial... OK
-bootstrap-1  |   Applying counties.0002_auto_20150804_1609... OK
-bootstrap-1  |   Applying counties.0003_add_default_ordering_to_county_model... OK
-bootstrap-1  |   Applying sites.0001_initial... OK
-bootstrap-1  |   Applying flatpages.0001_initial... OK
-bootstrap-1  |   Applying images.0001_initial... OK
-bootstrap-1  |   Applying images.0002_auto_20150727_1511... OK
-bootstrap-1  |   Applying users.0002_auto_20150730_1458... OK
-bootstrap-1  |   Applying reports.0002_report_county... OK
-bootstrap-1  |   Applying notifications.0001_initial... OK
-bootstrap-1  |   Applying reports.0003_auto_20150806_1715... OK
-bootstrap-1  |   Applying reports.0004_auto_20150821_1027... OK
-bootstrap-1  |   Applying reports.0005_auto_20150826_1632... OK
-bootstrap-1  |   Applying reports.0006_auto_20151013_1331... OK
-bootstrap-1  |   Applying reports.0007_change_default_ordering... OK
-bootstrap-1  |   Applying reports.008_report_city... OK
-bootstrap-1  |   Applying sessions.0001_initial... OK
-bootstrap-1  |   Applying sites.0002_alter_domain_unique... OK
-bootstrap-1  |   Applying species.0002_auto_20150707_1614... OK
-bootstrap-1  |   Applying species.0003_auto_20150727_1511... OK
-bootstrap-1  |   Applying species.0004_auto_20150728_0903... OK
-bootstrap-1  |   Applying species.0005_auto_20150730_1319... OK
-bootstrap-1  |   Applying species.0006_auto_20150821_1027... OK
-bootstrap-1  |   Applying species.0007_auto_20160120_1420... OK
-bootstrap-1  |   Applying species.0008_update_help_text... OK
-bootstrap-1  |   Applying users.0003_auto_20150819_0822... OK
-bootstrap-1  |   Applying users.0004_user_phone... OK
-bootstrap-1  |   Applying users.0005_user_has_completed_ofpd... OK
-bootstrap-1  |   Applying users.0006_auto_20151013_1331... OK
-bootstrap-1  |   Applying users.0007_fix_default_ordering_of_user_model... OK
-bootstrap-1  |   Applying users.0008_make_first_and_last_name_nullable... OK
-bootstrap-1  |   Applying users.0009_auto_20241028_0111... OK
-bootstrap-1  | Docker secret 'SentryDSN' is unavailable.
-bootstrap-1  | The backend 'emcee.backends.docker' does not support SMTP configuration.
-bootstrap-1  | Docker secret 'GOOGLE_API_KEY' is unavailable.
-bootstrap-1  | 
-bootstrap-1  | 211 static files copied to '/static'.
-bootstrap-1 exited with code 0
+    bootstrap-1  | Docker secret 'SentryDSN' is unavailable.
+    bootstrap-1  | The backend 'emcee.backends.docker' does not support SMTP configuration.
+    bootstrap-1  | Docker secret 'GOOGLE_API_KEY' is unavailable.
+    bootstrap-1  | Operations to perform:
+    bootstrap-1  |   Apply all migrations: admin, auth, cities, comments, contenttypes, counties, flatpages, images, notifications, reports, sessions, sites, species, users
+    bootstrap-1  | Running migrations:
+    bootstrap-1  |   Applying users.0001_initial... OK
+    bootstrap-1  |   Applying contenttypes.0001_initial... OK
+    bootstrap-1  |   Applying admin.0001_initial... OK
+    bootstrap-1  |   Applying admin.0002_logentry_remove_auto_add... OK
+    bootstrap-1  |   Applying admin.0003_logentry_add_action_flag_choices... OK
+    bootstrap-1  |   Applying contenttypes.0002_remove_content_type_name... OK
+    bootstrap-1  |   Applying auth.0001_initial... OK
+    bootstrap-1  |   Applying auth.0002_alter_permission_name_max_length... OK
+    bootstrap-1  |   Applying auth.0003_alter_user_email_max_length... OK
+    bootstrap-1  |   Applying auth.0004_alter_user_username_opts... OK
+    bootstrap-1  |   Applying auth.0005_alter_user_last_login_null... OK
+    bootstrap-1  |   Applying auth.0006_require_contenttypes_0002... OK
+    bootstrap-1  |   Applying auth.0007_alter_validators_add_error_messages... OK
+    bootstrap-1  |   Applying auth.0008_alter_user_username_max_length... OK
+    bootstrap-1  |   Applying auth.0009_alter_user_last_name_max_length... OK
+    bootstrap-1  |   Applying auth.0010_alter_group_name_max_length... OK
+    bootstrap-1  |   Applying auth.0011_update_proxy_permissions... OK
+    bootstrap-1  |   Applying auth.0012_alter_user_first_name_max_length... OK
+    bootstrap-1  |   Applying cities.0001_initial... OK
+    bootstrap-1  |   Applying species.0001_initial... OK
+    bootstrap-1  |   Applying reports.0001_initial... OK
+    bootstrap-1  |   Applying comments.0001_initial... OK
+    bootstrap-1  |   Applying comments.0002_auto_20150813_0849... OK
+    bootstrap-1  |   Applying comments.0003_change_default_visibility... OK
+    bootstrap-1  |   Applying counties.0001_initial... OK
+    bootstrap-1  |   Applying counties.0002_auto_20150804_1609... OK
+    bootstrap-1  |   Applying counties.0003_add_default_ordering_to_county_model... OK
+    bootstrap-1  |   Applying sites.0001_initial... OK
+    bootstrap-1  |   Applying flatpages.0001_initial... OK
+    bootstrap-1  |   Applying images.0001_initial... OK
+    bootstrap-1  |   Applying images.0002_auto_20150727_1511... OK
+    bootstrap-1  |   Applying users.0002_auto_20150730_1458... OK
+    bootstrap-1  |   Applying reports.0002_report_county... OK
+    bootstrap-1  |   Applying notifications.0001_initial... OK
+    bootstrap-1  |   Applying reports.0003_auto_20150806_1715... OK
+    bootstrap-1  |   Applying reports.0004_auto_20150821_1027... OK
+    bootstrap-1  |   Applying reports.0005_auto_20150826_1632... OK
+    bootstrap-1  |   Applying reports.0006_auto_20151013_1331... OK
+    bootstrap-1  |   Applying reports.0007_change_default_ordering... OK
+    bootstrap-1  |   Applying reports.008_report_city... OK
+    bootstrap-1  |   Applying sessions.0001_initial... OK
+    bootstrap-1  |   Applying sites.0002_alter_domain_unique... OK
+    bootstrap-1  |   Applying species.0002_auto_20150707_1614... OK
+    bootstrap-1  |   Applying species.0003_auto_20150727_1511... OK
+    bootstrap-1  |   Applying species.0004_auto_20150728_0903... OK
+    bootstrap-1  |   Applying species.0005_auto_20150730_1319... OK
+    bootstrap-1  |   Applying species.0006_auto_20150821_1027... OK
+    bootstrap-1  |   Applying species.0007_auto_20160120_1420... OK
+    bootstrap-1  |   Applying species.0008_update_help_text... OK
+    bootstrap-1  |   Applying users.0003_auto_20150819_0822... OK
+    bootstrap-1  |   Applying users.0004_user_phone... OK
+    bootstrap-1  |   Applying users.0005_user_has_completed_ofpd... OK
+    bootstrap-1  |   Applying users.0006_auto_20151013_1331... OK
+    bootstrap-1  |   Applying users.0007_fix_default_ordering_of_user_model... OK
+    bootstrap-1  |   Applying users.0008_make_first_and_last_name_nullable... OK
+    bootstrap-1  |   Applying users.0009_auto_20241028_0111... OK
+    bootstrap-1  | Docker secret 'SentryDSN' is unavailable.
+    bootstrap-1  | The backend 'emcee.backends.docker' does not support SMTP configuration.
+    bootstrap-1  | Docker secret 'GOOGLE_API_KEY' is unavailable.
+    bootstrap-1  | 
+    bootstrap-1  | 211 static files copied to '/static'.
+    bootstrap-1 exited with code 0
 
 
 Install data fixtures
