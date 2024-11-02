@@ -125,6 +125,10 @@ Install data fixtures
 
     docker compose exec app /bin/bash
 
+  run this command to initialize the media directory
+
+    cp -r media.template/* ../media/
+
   and run the following commands to load fixture data::
 
     /opt/venv/bin/python manage.py loaddata dummy_user
