@@ -127,7 +127,7 @@ Install data fixtures
 
   run this command to initialize the media directory
 
-    cp -r media.template/* ../media/
+     cp -r media.template/* ../media/
 
   and run the following commands to load fixture data::
 
