@@ -125,7 +125,7 @@ Install data fixtures
 
     docker compose exec app /bin/bash
 
-  run this command to initialize the media directory
+  run this command to initialize the media directory::
 
      cp -r media.template/* ../media/
 
